@@ -86,7 +86,7 @@ Para cada modelo atualizável: `GET /groups/{id}/datasets/{id}/refreshes?$top=1`
 
 ## 📊 Resultado
 
-Primeira execução real (nomes de clientes substituídos por fictícios):
+Exemplo de saída (dados fictícios):
 
 ![Exemplo de saída do notebook](img/exemplo_saida.png)
 
