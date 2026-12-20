@@ -40,7 +40,7 @@ Princípios que guiaram o desenvolvimento:
 - **Superficial e somente leitura:** o script lê só nome do workspace, nome do modelo e data/status da última atualização. Ele não abre relatório, não lê dados de cliente e não altera nada.
 - **Sem manutenção de lista:** o filtro é por **padrão de nome** (começa com número + ` - `), então **todo cliente novo entra automaticamente** na checagem.
 - **Só o que importa na tela:** os modelos OK entram apenas na contagem, e a tabela mostra somente o que precisa de atenção.
-- **Construído em passos curtos:** login → listar workspaces → checar datas → unificar em uma célula → gráfico. Cada etapa foi validada antes da próxima (inclusive comparando a lista da API com a lista real de clientes).
+- **Construído em passos curtos:** login → listar workspaces → checar datas → unificar em uma célula. Cada etapa foi validada antes da próxima (inclusive comparando a lista da API com a lista real de clientes).
 
 ---
 
@@ -51,7 +51,7 @@ Login (conta admin) ──► Lista workspaces + modelos (API de admin, 1 chamad
                     ──► Filtra workspaces de cliente (regex + exclusões)
                     ──► Última atualização de cada modelo (8 consultas em paralelo)
                     ──► Compara com a data de hoje (horário de Brasília)
-                    ──► Resumo + tabela de pendências + gráfico
+                    ──► Resumo + tabela de pendências
 ```
 
 ### 1. Login
@@ -80,7 +80,6 @@ Para cada modelo atualizável: `GET /groups/{id}/datasets/{id}/refreshes?$top=1`
 ### 5. Exibir
 - Linha de resumo: `Hoje: dd/mm/aaaa | ✅ X OK | 🔎 Y pra olhar`
 - Tabela **somente com as pendências**
-- Gráfico de barras com a contagem por situação
 
 ---
 
@@ -117,10 +116,6 @@ Na prática, a tarefa que levava **dezenas de minutos por dia** passou a levar c
 
 ### Instalação
 No terminal (no Windows, use `py` se `python` abrir a Microsoft Store):
-
-```bash
-py -m pip install azure-identity requests pandas matplotlib ipykernel
-```
 
 > Se o notebook acusar `No module named ...`, instale de dentro dele com `%pip install <pacote>`, porque assim o pacote vai para o Python do kernel.
 
