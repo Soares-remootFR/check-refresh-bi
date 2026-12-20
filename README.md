@@ -138,7 +138,7 @@ cred = InteractiveBrowserCredential(tenant_id="SEU_TENANT.onmicrosoft.com")
 ```
 
 ### Execução diária
-1. Abra `checar_atualizacoes.ipynb` no VS Code.
+1. Abra `Check_Refresh_BI.ipynb` no VS Code.
 2. Clique em **Run All**.
 3. Escolha a conta na aba do navegador.
 4. Leia o resumo. Se só houver ✅, está tudo certo.
@@ -149,7 +149,7 @@ cred = InteractiveBrowserCredential(tenant_id="SEU_TENANT.onmicrosoft.com")
 
 ```
 check-refresh-bi/
-├── checar_atualizacoes.ipynb   # notebook com a célula única de checagem
+├── Check_Refresh_BI.ipynb   # notebook com a célula única de checagem
 ├── img/
 │   └── exemplo_saida.png       # print da saída (dados anonimizados)
 └── README.md
