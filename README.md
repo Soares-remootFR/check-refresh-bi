@@ -117,6 +117,10 @@ Na prática, a tarefa que levava **dezenas de minutos por dia** passou a levar c
 ### Instalação
 No terminal (no Windows, use `py` se `python` abrir a Microsoft Store):
 
+```bash
+py -m pip install azure-identity requests pandas ipykernel
+```
+
 > Se o notebook acusar `No module named ...`, instale de dentro dele com `%pip install <pacote>`, porque assim o pacote vai para o Python do kernel.
 
 ### Configuração
